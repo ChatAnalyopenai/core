@@ -4,6 +4,7 @@
   "packageManager": "pnpm@9.7.0",
   "type": "module",
   "scripts": {
+    
     "dev": "node scripts/dev.js",
     "build": "node scripts/build.js",
     "build-dts": "tsc -p tsconfig.build-browser.json && tsc -p tsconfig.build-node.json && rollup -c rollup.dts.config.js",
